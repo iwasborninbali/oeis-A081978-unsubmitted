@@ -1,7 +1,7 @@
 # OEIS A081978: correction of the third form (not yet submitted)
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted** (lab registry, 28 Nov 2026).
+**OEIS status: not submitted** (lab registry, 29 Nov 2026).
 
 - [A081978](https://oeis.org/A081978), third form should be (p^r+1)/2: **verified** (2026-11-15: certificate complete: guide's reading, independent referee and replay, prior art (15 Nov 2026)). Certificate: complete.
 
