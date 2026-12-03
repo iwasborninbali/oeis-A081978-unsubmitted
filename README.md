@@ -1,7 +1,7 @@
 # OEIS A081978: correction of the third form (not yet submitted)
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted** (lab registry, 2 Dec 2026).
+**OEIS status: not submitted** (lab registry, 3 Dec 2026).
 
 - [A081978](https://oeis.org/A081978), third form should be (p^r+1)/2: **not-for-oeis** (2026-11-29: 29 Nov 2026: literature search, verdict known-present: the author of the comment recorded the correct form, the prime of the example and the obstruction to the minus form in his own entries of 2021 (A341234, A340865, A349699). A misprint in one comment line; nothing is submitted. The guide had kept this record against Alex's proposal and changed its position on this new fact). Certificate: complete.
 
